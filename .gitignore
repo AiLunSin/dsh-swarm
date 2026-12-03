@@ -5,3 +5,6 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+# 本地安全扫描工具配置，不入库
+.security/
